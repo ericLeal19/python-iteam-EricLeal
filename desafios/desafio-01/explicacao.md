@@ -1,13 +1,13 @@
 # Explicação — Desafio 01
 
-**Aluno:** _(seu nome)_  
-**Data:** _(data)_
+**Aluno:** _Eric Gabirel Silva Leal_  
+**Data:** _21 de maio 2026_
 
 ---
 
 ## O que meu programa faz
 
-_(Descreva em suas palavras o que cada parte do código faz. Não copie o enunciado — explique como você pensou na solução.)_
+_Pede o nome e ano de nascimento. Subtrai o ano de nascimento por 2026 e exibe Nome, Quantos anos e Hobbies mocados_
 
 ---
 
@@ -15,10 +15,10 @@ _(Descreva em suas palavras o que cada parte do código faz. Não copie o enunci
 
 > Por que é necessário converter o resultado do `input()` antes de calcular a idade? O que acontece se não converter?
 
-_(Sua resposta aqui — use suas próprias palavras. Pode incluir exemplos de código se ajudar a explicar.)_
+_Pois por padrão a função Input retorna uma string, e não é possível subtrair um número de um texto_
 
 ---
 
 ## Dificuldades encontradas
 
-_(Opcional: o que foi difícil? O que você pesquisou para resolver?)_
+_Me acostumando com as funções input_
