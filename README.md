@@ -1,17 +1,5 @@
 # python-iteam-EricLeal
 
-## Como usar este template
-
-> **Passo 1:** Clique no botão verde **"Use this template"** → **"Create a new repository"**
->
-> **Passo 2:** No campo "Repository name", escreva: `python-iteam-SEUNOME` (substitua `SEUNOME` pelo seu nome completo, sem acentos e sem espaços — ex: `python-iteam-JoaoSilva`)
->
-> **Passo 3:** Marque **"Public"** e clique em **"Create repository"**
->
-> **Passo 4:** Clone o repositório criado no seu computador e trabalhe a partir dele.
-
----
-
 Repositório de atividades do **Módulo 07 — Programação em Python**  
 Instituto Tecnológico Educacional da Amazônia — ITEAM  
 Curso: Capacitação em Desenvolvimento Full Stack | 2026
@@ -24,7 +12,7 @@ Curso: Capacitação em Desenvolvimento Full Stack | 2026
 |---|---|
 | **Nome completo** | _Eric Gabriel Silva Leal_ |
 | **Turma** | Vespertino 2026 |
-| **E-mail** | _erc.gsleal13@gmail.com_ |
+| **E-mail** | _eric.gsleal13@gmail.com_ |
 | **GitHub** | @_ericLeal19_ |
 
 ---
