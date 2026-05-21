@@ -1,13 +1,13 @@
 # Explicação — Desafio 02 — Calculadora de IMC
 
-**Aluno:** _(seu nome)_
-**Data:** _(data)_
+**Aluno:** _Eric Gabriel Silva Leal_
+**Data:** _21 de maio de 2026_
 
 ---
 
 ## O que meu programa faz
 
-_(Descreva em suas palavras o que cada parte do código faz.)_
+_Um programa que pede nome, peso e altura, calcula o IMC e entrega para o usuário._
 
 ---
 
@@ -15,10 +15,10 @@ _(Descreva em suas palavras o que cada parte do código faz.)_
 
 > Por que é necessário usar `float()` ao capturar peso e altura com `input()`? O que aconteceria se usássemos `int()` para a altura `1.75`?
 
-_(Sua resposta aqui — use suas próprias palavras.)_
+_Daria um erro pois inputs definidos como inteiros não podem contar pontos ou virgulas._
 
 ---
 
 ## Dificuldades encontradas
 
-_(Opcional: o que foi difícil? O que você pesquisou para resolver?)_
+_Esqueci de por os parênteses no calculo do IMC_
