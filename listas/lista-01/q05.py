@@ -1,6 +1,6 @@
 # Lista 01 — Questão 05: Encontre o Bug
-# Aluno: (seu nome)
-# Data:  (data)
+# Aluno: Eric Leal
+# Data:  22 de maio de 2026
 
 # ── Enunciado ───────────────────────────────────────────────────────────────
 # O código abaixo tem um bug lógico — executa sem erros, mas produz resultado errado.
@@ -15,3 +15,16 @@
 #   print(maior_nota([7.5, 9.0, 6.0, 8.5]))
 
 # ── Sua solução abaixo ──────────────────────────────────────────────────────
+
+def maior_nota(notas):
+       maior = 0
+       for nota in notas:
+           if nota > maior:
+               maior = nota  # bug aqui
+       return maior
+print(maior_nota([7.5, 9.0, 6.0, 8.5]))
+
+# Em python, dois sinais de iguais seguidos significam uma função
+# de comparação, geralmente usadas em estruturas condicionais.
+# Para atribuir algum valor a alguma variável, é necessessário 
+# apenas um sinal de igual ("=").

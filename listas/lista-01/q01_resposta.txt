@@ -1,6 +1,6 @@
 Lista 01 — Questão 01: Modelo de Memória
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  21 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -18,6 +18,15 @@ Código:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
+Adicionar mais um elemento ao final da lista de b não 
+afeta a lista "a" pois, apesar de "b" ter recebido o 
+conteúdo de "a", ainda são duas variáveis distintas.
 
-(escreva aqui com suas próprias palavras)
+[10, 20, 30, 40] [10, 20, 30, 40] [10, 20, 30, 40, 99]
 
+Estava equivocado, ao adicionar o último elemento na 
+lista b, o elemento também foi adicionado em a. 
+Ao referenciar o mesmo espaço de memória de a, b altera
+o valor de a também. Isso não acontece com c pois usou 
+a função .copy que copia os valores de a em outro 
+espaço da memória. 

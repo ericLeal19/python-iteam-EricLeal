@@ -1,6 +1,6 @@
 Lista 01 — Questão 02: Tipos e Conversão
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  21 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -17,5 +17,21 @@ Responda por raciocínio ANTES de executar. Depois confirme no REPL.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+1º float    | 5
+2º int      | 5
+3º undefind | null
+4º undefind | null
+5º boll     | False
+6º str      | True
 
+<class 'float'>
+<class 'int'>
+3
+False
+True
+True
+
+Errei a terceira, quarta e quinta. Na terceira ele 
+arredonda o valor, na quarta ele traduz o vazio como
+False e na quinta ele trata como verdadeiro já que 
+traduz o espaço preenchido como verdadeiro.
