@@ -1,6 +1,6 @@
 Lista 02 — Questão 05: Funções de Alta Ordem
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  29 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -15,5 +15,36 @@ Em q05_resposta.txt: explique o que significa dizer que funções são
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+def aplicar(lista, funcao):
+    """Aplica uma função a cada elemento de uma lista e retorna os resultados."""
+    return [funcao(elemento) for elemento in lista]
+
+# ── Demonstração ────────────────────────────────────────────────────────────
+### `q05.py`
+
+```python
+def aplicar(lista, funcao):
+    """Aplica uma função a cada elemento de uma lista e retorna os resultados."""
+    return [funcao(elemento) for elemento in lista]
+
+# ── Demonstração ────────────────────────────────────────────────────────────
+if __name__ == "__main__":
+    numeros = [1, 2, 3, 4, 5]
+
+    # (a) Função que eleva ao quadrado
+    quadrados = aplicar(numeros, lambda x: x ** 2)
+    print("Quadrados:", quadrados)  # Saída: [1, 4, 9, 16, 25]
+
+    # (b) Função que retorna True se o número for par
+    pares = aplicar(numeros, lambda x: x % 2 == 0)
+    print("São pares?:", pares)    # Saída: [False, True, False, True, False]
+
+Dizer que funções são **"cidadãs de primeira classe"** (*First-Class Citizens*) significa que elas são tratadas como qualquer outro objeto na linguagem (como inteiros, strings ou listas).
+
+Isso implica que as funções em Python podem ser:
+
+1. Passadas como argumentos para outras funções (como feito no parâmetro `funcao`).
+2. Retornadas por outras funções.
+3. Atribuídas a variáveis.
+4. Armazenadas em estruturas de dados (como listas e dicionários).
 

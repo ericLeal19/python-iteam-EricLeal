@@ -1,6 +1,6 @@
 Lista 02 — Questão 04: Escopo — LEGB
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  29 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -24,3 +24,15 @@ SUA RESPOSTA:
 
 (escreva aqui com suas próprias palavras)
 
+### Resultados do `print()`
+
+* **(a) Imprime:** `enclosing`
+* **(b) Imprime:** `enclosing`
+* **(c) Imprime:** `global`
+
+
+O Python busca variáveis de dentro para fora na ordem: Local  Enclosing (Escopo de funções externas)  Global Built-in.
+
+* No print (a): A função interna não possui x em seu escopo Local. O Python sobe um nível e encontra x no escopo Enclosing da função externa.
+* No print (b): Está no escopo Local da função externa, encontrando diretamente o valor ali definido.
+* No print (c): Está no nível da raiz do arquivo, acessando diretamente o escopo Global.

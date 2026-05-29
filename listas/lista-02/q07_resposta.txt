@@ -1,6 +1,6 @@
 Lista 02 — Questão 07: Interpretação de Classe
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  29 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -12,5 +12,26 @@ Leia a classe ContaBancaria do enunciado e responda SEM executar:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+### (a) Significado de `self.saldo`
+
+`self.saldo` é um **atributo de instância** que armazena o saldo específico daquela conta. O uso do `self` é obrigatório para que o dado fique associado ao objeto e persista na memória; se fosse uma variável local, o valor sumiria assim que o método terminasse de rodar.
+
+---
+
+### (b) Chamada de `conta.sacar(2000)` com saldo de `500`
+
+O código original provavelmente possui uma validação. O comportamento esperado é:
+
+* A condição de saldo insuficiente será acionada, impedindo o saque.
+* O saldo permanecerá inalterado em `500` e uma mensagem de erro ou exceção será lançada.
+
+---
+
+### (c) Nova implementação de `__str__`
+
+```python
+def __str__(self):
+    return f"Conta: {self.numero} | Saldo: R$ {self.saldo:.2f}"
+
+```
 

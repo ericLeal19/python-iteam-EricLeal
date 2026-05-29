@@ -1,6 +1,6 @@
 Lista 02 — Questão 02: Escolha da Estrutura
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  29 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -14,5 +14,37 @@ Para cada cenário, indique a estrutura mais adequada (list/tuple/dict/set) e ju
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+a) Coordenadas (latitude, longitude) de uma cidade:
+Estrutura: tuple
 
+Justificativa: Coordenadas têm estrutura fixa e não mudam. 
+Sendo imutável, a tupla garante a integridade dos dados e 
+proteção contra alterações acidentais.
+
+b) CPFs de usuários que já votaram:
+Estrutura: set
+Justificativa: Garante a unicidade dos elementos (recusa 
+duplicadas automaticamente) e possui busca extremamente rápida 
+($O(1)$) para verificar se o CPF já votou.
+
+c) Código de produto / preço em um catálogo:
+Estrutura: dict
+Justificativa: Caso ideal para associação de par chave-valor, 
+permitindo buscar ou atualizar o preço de um produto 
+instantaneamente através do seu código.
+
+d) Notas de um aluno ao longo do semestre:
+
+Estrutura: list
+
+Justificativa: É uma estrutura mutável e ordenada, ideal para 
+dados ordenados cronologicamente que crescem dinamicamente e 
+aceitam repetição.
+
+e) Dias úteis da semana (valor fixo, usado como chave de dict):
+
+Estrutura: tuple
+
+Justificativa: Chaves de dicionários exigem objetos imutáveis 
+(hashable). A tupla atende a esse critério por ser uma coleção 
+imutável de valores fixos.

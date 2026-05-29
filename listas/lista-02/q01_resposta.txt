@@ -1,6 +1,6 @@
 Lista 02 — Questão 01: Rastreamento — Lista e Dicionário
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Leal
+Data:  29 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -17,5 +17,18 @@ Depois execute e confirme.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+Estado final das variáveis após a execução:
 
+dados:
+{
+    "nome": "Ana", 
+    "notas": [8.0, 7.5, 9.0, 6.5], 
+    "media": 7.75
+}
+
+media
+7.75
+
+
+chaves
+["nome", "notas", "media"]
