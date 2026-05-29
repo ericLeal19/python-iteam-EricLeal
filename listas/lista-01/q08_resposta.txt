@@ -1,6 +1,6 @@
 Lista 01 — Questão 08: is vs ==
-Aluno: (seu nome)
-Data:  (data)
+Aluno: Eric Gabriel Silva Leal
+Data:  29 de maio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ENUNCIADO:
@@ -11,5 +11,11 @@ Em que situação é correto usar is em código profissional?
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
+== (Igualdade): Compara os valores (o conteúdo) dos objetos. 
+Retorna True se o que está dentro deles for igual, mesmo que 
+estejam guardados em lugares diferentes da memória.
 
+is (Identidade): Compara a identidade (o endereço de memória). 
+Retorna True apenas se ambas as variáveis apontarem exatamente 
+para o mesmo objeto na memória (id(a) == id(b)).
 
